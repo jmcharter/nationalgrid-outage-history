@@ -1,7 +1,15 @@
 {
-  "lastUpdated": "2026-12-17T20:17:00.000+0000",
+  "lastUpdated": "2026-12-17T23:39:00.000+0000",
   "twitterEnabled": false,
   "incidents": [
+    {
+      "loc": [
+        50.42355,
+        -4.127477
+      ],
+      "id": "INCD-121360-l",
+      "region": "South West"
+    },
     {
       "loc": [
         50.59198,
@@ -12,18 +20,74 @@
     },
     {
       "loc": [
-        50.13565,
-        -5.456402
+        50.58539,
+        -3.68032
       ],
-      "id": "INCD-121416-l",
+      "id": "INCD-121379-l",
       "region": "South West"
     },
     {
       "loc": [
-        53.05447,
-        -2.181168
+        51.15876,
+        -3.339894
       ],
-      "id": "INCD-80536-p",
+      "id": "INCD-121438-l",
+      "region": "South West"
+    },
+    {
+      "loc": [
+        50.6249,
+        -4.1718
+      ],
+      "id": "INCD-121376-l",
+      "region": "South West"
+    },
+    {
+      "loc": [
+        50.97527,
+        -4.33215
+      ],
+      "id": "INCD-121421-l",
+      "region": "South West"
+    },
+    {
+      "loc": [
+        51.86306,
+        -4.321898
+      ],
+      "id": "INCD-67264-f",
+      "region": "South Wales"
+    },
+    {
+      "loc": [
+        51.6718,
+        -4.710058
+      ],
+      "id": "INCD-67251-f",
+      "region": "South Wales"
+    },
+    {
+      "loc": [
+        52.21615,
+        -2.122039
+      ],
+      "id": "INCD-80740-p",
+      "region": "West Midlands"
+    },
+    {
+      "loc": [
+        52.49629,
+        -2.0199
+      ],
+      "id": "INCD-80734-p",
+      "region": "West Midlands"
+    },
+    {
+      "loc": [
+        51.6949,
+        -2.469077
+      ],
+      "id": "INCD-366721-f",
       "region": "West Midlands"
     },
     {
@@ -36,19 +100,27 @@
     },
     {
       "loc": [
-        51.55255,
-        -2.412876
-      ],
-      "id": "INCD-78771-p",
-      "region": "West Midlands"
-    },
-    {
-      "loc": [
         51.53185,
         -2.459297
       ],
       "id": "INCD-80694-p",
       "region": "West Midlands"
+    },
+    {
+      "loc": [
+        53.29831,
+        -1.16804
+      ],
+      "id": "INCD-18480-n",
+      "region": "East Midlands"
+    },
+    {
+      "loc": [
+        52.6831,
+        -1.060798
+      ],
+      "id": "INCD-18424-n",
+      "region": "East Midlands"
     }
   ],
   "updatePeriod": 30000,
