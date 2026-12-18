@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-18T10:36:00.000+0000",
+  "lastUpdated": "2026-12-18T16:28:00.000+0000",
   "twitterEnabled": false,
   "incidents": [
     {
       "loc": [
-        50.71268,
-        -3.544936
+        50.33757,
+        -4.807783
       ],
-      "id": "INCD-121465-l",
+      "id": "INCD-121500-l",
       "region": "South West"
     },
     {
@@ -20,35 +20,35 @@
     },
     {
       "loc": [
-        51.02363,
-        -4.207074
+        51.41832,
+        -2.544124
       ],
-      "id": "INCD-121496-l",
+      "id": "INCD-121476-l",
       "region": "South West"
     },
     {
       "loc": [
-        51.03204,
-        -3.058126
+        50.32705,
+        -4.026834
       ],
-      "id": "INCD-121469-l",
+      "id": "INCD-121536-l",
       "region": "South West"
     },
     {
       "loc": [
-        50.57875,
-        -3.480437
+        52.55102,
+        -2.014778
       ],
-      "id": "INCD-121494-l",
-      "region": "South West"
+      "id": "INCD-80813-p",
+      "region": "West Midlands"
     },
     {
       "loc": [
-        51.74286,
-        -4.290029
+        52.22751,
+        -2.73987
       ],
-      "id": "INCD-67287-f",
-      "region": "South Wales"
+      "id": "INCD-80768-p",
+      "region": "West Midlands"
     },
     {
       "loc": [
@@ -60,26 +60,26 @@
     },
     {
       "loc": [
-        52.25332,
-        -2.485656
+        52.25846,
+        -0.848309
       ],
-      "id": "INCD-80810-p",
-      "region": "West Midlands"
-    },
-    {
-      "loc": [
-        53.326,
-        -0.929578
-      ],
-      "id": "INCD-18509-n",
+      "id": "INCD-23270-t",
       "region": "East Midlands"
     },
     {
       "loc": [
-        53.13504,
-        -0.409266
+        52.9036,
+        -1.18708
       ],
-      "id": "INCD-18506-n",
+      "id": "INCD-18549-n",
+      "region": "East Midlands"
+    },
+    {
+      "loc": [
+        52.47561,
+        -1.479009
+      ],
+      "id": "INCD-18508-n",
       "region": "East Midlands"
     }
   ],
@@ -87,9 +87,9 @@
   "incidentStatus": 200,
   "alertSummary": [
     {
-      "displayDate": 1759671990139,
-      "id": 5,
-      "flagAsNew": false
+      "displayDate": 1797597000000,
+      "id": 12,
+      "flagAsNew": true
     }
   ]
 }
