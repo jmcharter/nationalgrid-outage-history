@@ -1,7 +1,23 @@
 {
-  "lastUpdated": "2026-12-18T20:45:00.000+0000",
+  "lastUpdated": "2026-12-19T00:04:00.000+0000",
   "twitterEnabled": false,
   "incidents": [
+    {
+      "loc": [
+        52.03575,
+        -4.471922
+      ],
+      "id": "INCD-67374-f",
+      "region": "South Wales"
+    },
+    {
+      "loc": [
+        51.46259,
+        -3.446893
+      ],
+      "id": "INCD-67383-f",
+      "region": "South Wales"
+    },
     {
       "loc": [
         52.08381,
@@ -12,10 +28,18 @@
     },
     {
       "loc": [
-        52.8269,
-        -2.105196
+        52.57373,
+        -2.082735
       ],
-      "id": "INCD-80889-p",
+      "id": "INCD-80890-p",
+      "region": "West Midlands"
+    },
+    {
+      "loc": [
+        52.65013,
+        -2.910606
+      ],
+      "id": "INCD-80903-p",
       "region": "West Midlands"
     },
     {
@@ -28,18 +52,10 @@
     },
     {
       "loc": [
-        52.9797,
-        -2.135206
+        52.6186,
+        -1.095591
       ],
-      "id": "INCD-80837-p",
-      "region": "West Midlands"
-    },
-    {
-      "loc": [
-        53.13504,
-        -0.409266
-      ],
-      "id": "INCD-18506-n",
+      "id": "INCD-23287-t",
       "region": "East Midlands"
     },
     {
@@ -48,14 +64,6 @@
         -1.294505
       ],
       "id": "INCD-18576-n",
-      "region": "East Midlands"
-    },
-    {
-      "loc": [
-        52.413,
-        -1.528527
-      ],
-      "id": "INCD-18579-n",
       "region": "East Midlands"
     }
   ],
