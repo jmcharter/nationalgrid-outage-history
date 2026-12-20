@@ -1,7 +1,15 @@
 {
-  "lastUpdated": "2026-12-20T13:29:00.000+0000",
+  "lastUpdated": "2026-12-20T17:54:00.000+0000",
   "twitterEnabled": false,
   "incidents": [
+    {
+      "loc": [
+        50.3512,
+        -3.894291
+      ],
+      "id": "INCD-121789-l",
+      "region": "South West"
+    },
     {
       "loc": [
         51.02558,
@@ -12,42 +20,34 @@
     },
     {
       "loc": [
-        50.73014,
-        -3.409638
+        51.56413,
+        -2.664695
       ],
-      "id": "INCD-121727-l",
+      "id": "INCD-121805-l",
       "region": "South West"
     },
     {
       "loc": [
-        50.39016,
-        -4.117441
+        50.13172,
+        -5.5529
       ],
-      "id": "INCD-121769-l",
+      "id": "INCD-121809-l",
       "region": "South West"
     },
     {
       "loc": [
-        50.87206,
-        -4.072365
+        50.79249,
+        -3.205187
       ],
-      "id": "INCD-121728-l",
+      "id": "INCD-121828-l",
       "region": "South West"
     },
     {
       "loc": [
-        50.41916,
-        -4.103474
+        50.47963,
+        -4.699759
       ],
-      "id": "INCD-121724-l",
-      "region": "South West"
-    },
-    {
-      "loc": [
-        50.32627,
-        -5.13562
-      ],
-      "id": "INCD-121721-l",
+      "id": "INCD-121786-l",
       "region": "South West"
     },
     {
@@ -60,74 +60,34 @@
     },
     {
       "loc": [
-        51.84478,
-        -4.49951
-      ],
-      "id": "INCD-67506-f",
-      "region": "South Wales"
-    },
-    {
-      "loc": [
-        51.82794,
-        -4.969687
-      ],
-      "id": "INCD-67532-f",
-      "region": "South Wales"
-    },
-    {
-      "loc": [
-        51.82408,
-        -4.73082
-      ],
-      "id": "INCD-67555-f",
-      "region": "South Wales"
-    },
-    {
-      "loc": [
-        51.82408,
-        -4.73082
-      ],
-      "id": "INCD-67514-f",
-      "region": "South Wales"
-    },
-    {
-      "loc": [
-        52.04713,
-        -4.235554
-      ],
-      "id": "INCD-67559-f",
-      "region": "South Wales"
-    },
-    {
-      "loc": [
-        51.61372,
-        -3.443737
-      ],
-      "id": "INCD-67556-f",
-      "region": "South Wales"
-    },
-    {
-      "loc": [
-        52.02237,
-        -4.349048
-      ],
-      "id": "INCD-67519-f",
-      "region": "South Wales"
-    },
-    {
-      "loc": [
-        51.82408,
-        -4.73082
-      ],
-      "id": "INCD-67504-f",
-      "region": "South Wales"
-    },
-    {
-      "loc": [
         51.58694,
         -4.04765
       ],
       "id": "INCD-67557-f",
+      "region": "South Wales"
+    },
+    {
+      "loc": [
+        52.06982,
+        -4.042084
+      ],
+      "id": "INCD-67562-f",
+      "region": "South Wales"
+    },
+    {
+      "loc": [
+        51.7521,
+        -4.226455
+      ],
+      "id": "INCD-67575-f",
+      "region": "South Wales"
+    },
+    {
+      "loc": [
+        51.87908,
+        -4.767716
+      ],
+      "id": "INCD-67568-f",
       "region": "South Wales"
     },
     {
@@ -140,50 +100,26 @@
     },
     {
       "loc": [
-        52.57559,
-        -2.018224
+        52.028,
+        -1.327713
       ],
-      "id": "INCD-81064-p",
+      "id": "INCD-81093-p",
       "region": "West Midlands"
     },
     {
       "loc": [
-        52.48449,
-        -2.08759
+        52.64345,
+        -1.110138
       ],
-      "id": "INCD-81044-p",
-      "region": "West Midlands"
-    },
-    {
-      "loc": [
-        52.58963,
-        -2.059384
-      ],
-      "id": "INCD-80999-p",
-      "region": "West Midlands"
-    },
-    {
-      "loc": [
-        52.94126,
-        -1.26813
-      ],
-      "id": "INCD-18672-n",
+      "id": "INCD-18777-n",
       "region": "East Midlands"
     },
     {
       "loc": [
-        53.3076,
-        -1.1143
+        52.8192,
+        -1.658776
       ],
-      "id": "INCD-18684-n",
-      "region": "East Midlands"
-    },
-    {
-      "loc": [
-        53.018,
-        -1.358227
-      ],
-      "id": "INCD-18748-n",
+      "id": "INCD-18800-n",
       "region": "East Midlands"
     }
   ],
