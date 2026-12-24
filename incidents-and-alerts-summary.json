@@ -1,14 +1,22 @@
 {
-  "lastUpdated": "2026-12-24T02:53:00.000+0000",
+  "lastUpdated": "2026-12-24T09:53:00.000+0000",
   "twitterEnabled": false,
   "incidents": [
     {
       "loc": [
-        51.43057,
-        -2.84512
+        50.682,
+        -3.24534
       ],
-      "id": "INCD-122113-l",
+      "id": "INCD-122197-l",
       "region": "South West"
+    },
+    {
+      "loc": [
+        53.08262,
+        -2.024263
+      ],
+      "id": "INCD-81828-m",
+      "region": "West Midlands"
     },
     {
       "loc": [
@@ -20,10 +28,18 @@
     },
     {
       "loc": [
-        52.62571,
-        -0.993137
+        53.20377,
+        -1.681677
       ],
-      "id": "INCD-145974-h",
+      "id": "INCD-146003-h",
+      "region": "East Midlands"
+    },
+    {
+      "loc": [
+        52.64442,
+        -1.700869
+      ],
+      "id": "INCD-145997-h",
       "region": "East Midlands"
     }
   ],
